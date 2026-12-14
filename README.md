@@ -1,4 +1,4 @@
-# CSCBE2
+# CSCBE
 
 # Règlement
 - On ne travaille jamais directement sur main.
